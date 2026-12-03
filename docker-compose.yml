@@ -1,0 +1,35 @@
+services:
+  arena:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      PROMPTARENA_PROVIDER: ${PROMPTARENA_PROVIDER:-ollama}
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://ollama:11434}
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-llama3.2:1b}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_BASE_URL: ${OPENAI_BASE_URL:-https://api.openai.com/v1}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-4o-mini}
+      PROMPTARENA_DB: /app/data/scores.db
+      PROMPTARENA_RATE_LIMIT: ${PROMPTARENA_RATE_LIMIT:-30}
+      PROMPTARENA_DEFENSE_RUNS: ${PROMPTARENA_DEFENSE_RUNS:-2}
+    volumes:
+      - arena-data:/app/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    depends_on:
+      - ollama
+
+  ollama:
+    image: ollama/ollama:latest
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama:/root/.ollama
+
+volumes:
+  arena-data:
+  ollama:
