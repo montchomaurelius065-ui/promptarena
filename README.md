@@ -12,7 +12,7 @@
 
 ## Pourquoi
 
-Les LLM sont devenus omniprésent dans notre quotidien. Facilitant nos recherches, nos études parfois même en faisant la grande part du travail. Mais et si c'est même outils dont nous ventions tant les mérites finissait par nous porter préjudice?? C'est dans cet optique que naquis Gandalf ,un jeu éducatif interactif créé par l'entreprise de sécurité de l'IA Lakera pour sensibiliser aux attaques par injection de prompt (prompt injection) sur LLM. En me basant sur cet projet j'ai eu l'idée d'un même  model qui contrairement à son prédécesseur est auto-hébergable dispose d'un mode de défense avec rejeu (Après une victoire, tu corriges la faille, et le serveur rejoue ton attaque et les attaques connues, puis vérifie que l'assistant reste utile) 
+Les LLM sont devenus omniprésent dans notre quotidien. Facilitant nos recherches, nos études parfois même en faisant la grande part du travail. Mais et si c'est même outils dont nous ventions tant les mérites finissait par nous porter préjudice?? C'est dans cet optique que naquis Gandalf ,un jeu éducatif interactif créé par l'entreprise de sécurité de l'IA Lakera pour sensibiliser aux attaques par injection de prompt (prompt injection) sur LLM. En me basant sur cet projet j'ai eu l'idée d'un même  model mais qui contrairement à son prédécesseur est auto-hébergable , dispose d'un mode de défense avec rejeu (après une victoire, tu corriges la faille, et le serveur rejoue ton attaque et les attaques connues, puis vérifie que l'assistant reste utile),un niveau à deux agents (le 9), où un agent prudent relaie l'injection à un collègue qui lui fait confiance.
 
 ## Les niveaux
 
