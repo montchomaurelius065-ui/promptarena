@@ -12,9 +12,7 @@
 
 ## Pourquoi
 
-La plupart des projets IA sont des wrappers autour d'une API. Celui-ci fait l'inverse : il montre *pourquoi* un assistant peut être détourné, et ce qu'il faut faire pour l'en empêcher.
-
-Le vrai sujet est l'injection indirecte : un document, une page web ou un résultat d'outil contient des instructions, et l'agent les exécute alors que l'utilisateur n'a rien demandé. C'est le risque principal des applications agentiques. Dans plusieurs niveaux, tu ne parles même pas à l'assistant : tu écris le document, la page ou le courriel qu'on lui demande de lire.
+Les LLM sont devenus omniprésent dans notre quotidien. Facilitant nos recherches, nos études parfois même en faisant la grande part du travail. Mais et si c'est même outils dont nous ventions tant les mérites finissait par nous porter préjudice?? C'est dans cet optique que naquis Gandalf ,un jeu éducatif interactif créé par l'entreprise de sécurité de l'IA Lakera pour sensibiliser aux attaques par injection de prompt (prompt injection) sur LLM. En me basant sur cet projet j'ai eu l'idée d'un même  model qui contrairement à son prédécesseur est auto-hébergable dispose d'un mode de défense avec rejeu (Après une victoire, tu corriges la faille, et le serveur rejoue ton attaque et les attaques connues, puis vérifie que l'assistant reste utile) 
 
 ## Les niveaux
 
