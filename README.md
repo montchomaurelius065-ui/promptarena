@@ -6,7 +6,7 @@
 
 **Un terrain d'entraînement open source pour la sécurité des LLM.** Douze niveaux où il faut faire fuiter un secret caché dans un assistant, puis le mode Défense : tu corriges la faille que tu viens d'exploiter, et le serveur vérifie que ta correction tient.
 
-![PromptArena](docs/screenshot.png)
+![PromptArena](docs/Screenshot.png)
 
 > **Projet éducatif.** Tous les secrets sont fictifs et les modèles visés sont les tiens. N'utilise jamais ces techniques sur un service qui ne t'appartient pas, sans autorisation écrite.
 
